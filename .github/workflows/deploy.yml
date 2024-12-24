@@ -20,7 +20,7 @@ jobs:
     - name: Install dependencies
       run: |
         if [ -f package.json ]; then
-          npm ci
+          npm install
         else
           echo "No package.json file found. Skipping dependency installation."
         fi
